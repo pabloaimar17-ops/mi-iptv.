@@ -1,0 +1,22 @@
+#EXTM3U
+# Lista personal de canales gratuitos de España
+# Fuentes públicas recopiladas de directorios que aplican una política de canales gratuitos/oficiales.
+# La disponibilidad, geobloqueos y derechos pueden cambiar. No se garantiza que todos los streams funcionen siempre.
+
+#EXTINF:-1 tvg-id="24Horas.es@SD" tvg-name="Canal 24 Horas" group-title="Noticias",Canal 24 Horas
+https://ztnr.rtve.es/ztnr/1694255.m3u8
+
+#EXTINF:-1 tvg-id="24HorasCanarias.es@SD" tvg-name="24 Horas Canarias" group-title="Canarias;Noticias",24 Horas Canarias
+https://ztnr.rtve.es/ztnr/5473142.m3u8
+
+#EXTINF:-1 tvg-id="CanalParlamento.es@SD" tvg-name="Canal Parlamento" group-title="Institucional",Canal Parlamento
+https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/master.m3u8
+
+#EXTINF:-1 tvg-id="AtlanticoTelevision.es@HD" tvg-name="Atlántico Televisión" group-title="Canarias;General",Atlántico Televisión
+https://live.atlanticotelevision.com/hls/hi/index.m3u8
+
+#EXTINF:-1 tvg-id="ETB2.es" tvg-name="EITB2" group-title="General",EITB2
+https://multimedia.eitb.eus/live-content/etb2hd-hls/bitrate_4.m3u8
+
+#EXTINF:-1 tvg-id="CanalSurAndalucia.es@SD" tvg-name="Canal Sur Andalucía" group-title="General",Canal Sur Andalucía
+https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8
